@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "932430274799",
+    "project_id": "physio-monitoring-app",
+    "storage_bucket": "physio-monitoring-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:932430274799:android:ce6ff604f774a0fffefb1a",
+        "android_client_info": {
+          "package_name": "com.example.physiotherapy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChPAC4vCXGEIvLG5wPdWAdtst7soUF9n4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
